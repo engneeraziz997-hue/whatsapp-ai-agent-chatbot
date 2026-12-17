@@ -60,7 +60,7 @@
 
 ### 1️⃣ تثبيت الاعتماديات:
 ```bash
-git clone https://github.com/YOUR_USERNAME/whatsapp-ai-agent-chatbot.git
+git clone https://github.com/engneeraziz997-hue/whatsapp-ai-agent-chatbot.git
 cd whatsapp-ai-agent-chatbot
 pip install -r requirements.txt
 ```
